@@ -3,7 +3,7 @@
 
 🚀 **Product-Focused Builder**: I create products of direct value to end-users, starting from real-world problems and iterating toward the simplest shippable solution.  
 🤖 **AI-Assisted Engineering**: Building applications with modern AI workflows while maintaining deep architectural rigor—understanding internals, APIs, edge cases, and performance limits.  
-📈 **Software, AI & Quantitative Systems**: Passionate about quantitative finance and autonomous tooling—built multi-agent trading research workflows, conversational financial agents, and real-time NSE market simulators.  
+📈 **Software, AI & Quantitative Systems**: Passionate about quantitative finance and autonomous tooling—built multi-agent trading research workflows, conversational financial agents, SLM-powered discovery engines, and real-time NSE market simulators.  
 🧠 **First-Principles Mindset**: Learning by building from scratch, deeply exploring concepts, and turning theoretical understanding into working code.  
 ⚡ **System Optimization & Automation**: Driven by debugging, simplifying complex architectures, and automating repetitive tasks into streamlined products.
 
@@ -65,9 +65,11 @@
 # 🚀 Featured Projects:
 
 - 📈 **[Quant Trading App](https://github.com/NotSaM7/quant_trading)** ([Live Demo](https://quant-trading-zeta.vercel.app/))  
-  *Autonomous multi-agent quantitative trading research platform using LangGraph, FastAPI, and React.*
+  *Autonomous multi-agent quantitative trading platform with episodic pgvector RAG memory, NSE market-hours auto-trading (10s take-profit checks), and 2×ATR trailing-stop execution using LangGraph, FastAPI, and React.*
 - 💬 **[Expense Tracker via WhatsApp](https://github.com/NotSaM7/expense-tracker-via-whatsapp)**  
-  *Conversational expense management agent integrating Meta Cloud WhatsApp API, Gemini AI, and Supabase.*
+  *Conversational expense tracker integrating Meta Cloud WhatsApp API, Gemini AI, automated Gmail bank/UPI alert ingestion (Google Apps Script), and Supabase.*
+- 🚗 **[Cars24 SLM Discovery Engine](https://github.com/NotSaM7/cars24-SLM)** ([Live Demo](https://cars24slm.vercel.app/))  
+  *SLM-powered used car discovery and Delhi-NCR NGT regulatory analytics engine using Groq API, FastAPI, SQLite, Streamlit, and Vercel.*
 - 📊 **[Stock Trading Simulation Game](https://github.com/NotSaM7/stock_sim)**  
   *Indian equity (NSE) paper-trading simulator with real-time yfinance market streams, charting, and P&L tracking.*
 
